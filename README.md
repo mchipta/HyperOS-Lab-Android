@@ -1,21 +1,19 @@
-# HyperOS Lab for Android
+# HyperOS Lab
 
-![HyperOS Lab: eight HyperOS modules, one APK](hyperos-lab-cover-final.jpg)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat) [![Telegram Downloads](https://img.shields.io/badge/Telegram-Downloads-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_downloads/44)
 
-HyperOS Lab combines eight modules into one LSPosed APK. Features are off by default.
+![HyperOS Lab](hyperos-lab-cover-final.jpg)
 
-- **Home screen:** iPhone-style App Library and glass dock.
-- **System UI:** iPhone-style gesture indicator, lock-screen charging capsule and power-menu blur.
-- **Apps and widgets:** iPhone-style Xiaomi Settings, Gallery Memories photo widget and experimental glass panels in Contacts & Calls, Security and File Manager.
+Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-style gesture indicator and Settings layout, a Memories photo widget, and a lock-screen charging capsule. Add blur to the power menu and experimental glass panels in Contacts & Calls, Security, and File Manager.
 
-## Download and setup
+**Version:** 1.0 beta.17
 
-Get the APK and matching source from the [release page](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17). Requires Android 13 or later, HyperOS and LSPosed API 102. ROM and app compatibility varies.
+📥 Download: [GitHub Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17) • [Telegram](https://t.me/hyperoslab_downloads/44) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
 
-1. Install the APK, enable HyperOS Lab in LSPosed and select only the scopes required by the features you use.
-2. Disable overlapping standalone modules in LSPosed. Set up the new Memories widget before removing the old one; widget instances and preferences do not migrate.
-3. In **Parameters**, enable one feature and restart the app shown in its description. A full phone reboot is not required for every change.
+## Setup
 
-[Module catalog](https://github.com/mchipta/HyperOS-Lab) · [Telegram channel](https://t.me/hyperoslab_mods) · [Telegram chat](https://t.me/hyperoslab_chat)
+1. Install the APK on HyperOS (Android 13+), enable HyperOS Lab in **LSPosed API 102**, and select only the scopes required by the features you use.
+2. Disable overlapping standalone modules before enabling their replacements. For Memories, add a new widget from Lab before removing the standalone app: existing widgets and settings don't migrate.
+3. Enable one feature in **Parameters**, then restart the affected app. A full reboot is not required for every change.
 
-Developer: [mchipta](https://t.me/mchipta). Required licensing and attribution are included in the APK and matching source archive.
+[Module catalog](https://github.com/mchipta/HyperOS-Lab) · Developer: [mchipta](https://t.me/mchipta) · [Corresponding source](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.17/HyperOS-Lab-1.0-beta.17-source.zip)
