@@ -14,6 +14,17 @@ Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-styl
 
 📥 Download: [GitHub Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
 
+### Screenshots
+
+<p align="center">
+  <a href="hyperos-lab-screens.jpg"><img src="hyperos-lab-screens.jpg" width="760" alt="App Library, glass dock, iPhone-style Settings, and power menu"></a><br>
+  <em>App Library · Glass dock · Settings · Power menu</em>
+</p>
+<details>
+<summary>Charging capsule and glass panels</summary>
+<p align="center"><a href="hyperos-lab-details.jpg"><img src="hyperos-lab-details.jpg" width="760" alt="Charging capsule and blurred bottom panels in Contacts, File Manager, and Security"></a></p>
+</details>
+
 ### Install & activate
 
 1. Install the APK on HyperOS (Android 13+), enable HyperOS Lab in **LSPosed API 102**, and select only the scopes required by the features you use.
@@ -31,6 +42,10 @@ HyperOS Lab добавляет библиотеку приложений, пол
 **Версия:** 1.0 beta.17
 
 📥 Скачать: [Релиз GitHub](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
+
+### Скриншоты
+
+[Открыть галерею ↑](#screenshots) · [Капсула зарядки и размытие панелей](hyperos-lab-details.jpg)
 
 ### Установка и активация
 
