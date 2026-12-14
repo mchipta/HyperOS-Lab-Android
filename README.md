@@ -1,6 +1,6 @@
 # HyperOS Lab for Android
 
-![HyperOS Lab: eight HyperOS modules, one APK](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.17/hyperos-lab-cover.jpg)
+![HyperOS Lab: eight HyperOS modules, one APK](hyperos-lab-cover-final.jpg)
 
 HyperOS Lab combines eight modules into one LSPosed APK. Features are off by default.
 
