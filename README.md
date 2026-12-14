@@ -10,9 +10,9 @@
 
 Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-style gesture indicator and Settings layout, a Memories photo widget, and a lock-screen charging capsule. Add blur to the power menu and experimental glass panels in Contacts & Calls, Security, and File Manager.
 
-**Version:** 1.0 beta.17
+**Version:** 1.0 beta.20
 
-📥 Download: [GitHub Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
+📥 Download: [GitHub Release](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.20) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
 
 ### Screenshots
 
@@ -29,9 +29,9 @@ Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-styl
 
 1. Install the APK on HyperOS (Android 13+), enable HyperOS Lab in **LSPosed API 102**, and select only the scopes required by the features you use.
 2. Disable overlapping standalone modules before enabling their replacements. For Memories, add a new widget from Lab before removing the standalone app: existing widgets and settings don't migrate.
-3. Enable one feature in **Parameters**, then restart the affected app. A full reboot is not required for every change.
+3. Enable one feature in **Parameters**, then restart the affected app. For notification flash (Android 14+), select **System Framework**, enable the switch, then reboot. The camera LED flashes only when the phone is locked or the display is off.
 
-[Module catalog](https://github.com/mchipta/HyperOS-Lab) · Developer: [mchipta](https://t.me/mchipta) · [Corresponding source](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.17/HyperOS-Lab-1.0-beta.17-source.zip)
+[Module catalog](https://github.com/mchipta/HyperOS-Lab) · Developer: [mchipta](https://t.me/mchipta) · [Corresponding source](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.20/HyperOS-Lab-1.0-beta.20-source.zip)
 
 ---
 
@@ -39,9 +39,9 @@ Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-styl
 
 HyperOS Lab добавляет библиотеку приложений, полоску жестов и компоновку настроек в стиле iPhone, стеклянный док, фотовиджет «Воспоминания» и капсулу зарядки на экране блокировки. Есть размытие меню питания и экспериментальное размытие нижних панелей в «Контактах и вызовах», «Безопасности» и «Проводнике».
 
-**Версия:** 1.0 beta.17
+**Версия:** 1.0 beta.20
 
-📥 Скачать: [Релиз GitHub](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.17) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
+📥 Скачать: [Релиз GitHub](https://github.com/mchipta/HyperOS-Lab-Android/releases/tag/v1.0-beta.20) • [4PDA](https://4pda.to/forum/index.php?showtopic=603033&view=findpost&p=146503765)
 
 ### Скриншоты
 
@@ -51,6 +51,7 @@ HyperOS Lab добавляет библиотеку приложений, пол
 
 1. Установи APK на HyperOS (Android 13 и новее). Включи HyperOS Lab в **LSPosed API 102** и отметь только нужные приложения.
 2. Сначала отключи совпадающие отдельные модули в LSPosed. Новый виджет «Воспоминания» добавь из HyperOS Lab до удаления прежнего приложения: готовые виджеты и настройки не переносятся.
-3. Включи нужную функцию в разделе **«Параметры»** и перезапусти указанное под ней приложение. Перезагружать телефон после каждого изменения не нужно.
+3. Включи нужную функцию в разделе **«Параметры»** и перезапусти указанное под ней приложение. Для вспышки уведомлений (Android 14+) отметь **«Системный фреймворк»**, включи переключатель и перезагрузи телефон. Вспышка мигает только при блокировке телефона или выключенном экране.
 
-[Каталог модулей](https://github.com/mchipta/HyperOS-Lab) · Разработчик: [mchipta](https://t.me/mchipta) · [Исходники этой сборки](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.17/HyperOS-Lab-1.0-beta.17-source.zip)
+[Каталог модулей](https://github.com/mchipta/HyperOS-Lab) · Разработчик: [mchipta](https://t.me/mchipta) · [Исходники этой сборки](https://github.com/mchipta/HyperOS-Lab-Android/releases/download/v1.0-beta.20/HyperOS-Lab-1.0-beta.20-source.zip)
+
