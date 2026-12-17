@@ -20,10 +20,10 @@ Customize HyperOS with an iPhone-style App Library, a glass dock, an iPhone-styl
   <a href="hyperos-lab-screens.jpg"><img src="hyperos-lab-screens.jpg" width="760" alt="App Library, glass dock, iPhone-style Settings, and power menu"></a><br>
   <em>App Library · Glass dock · Settings · Power menu</em>
 </p>
-<details>
-<summary>Charging capsule and glass panels</summary>
-<p align="center"><a href="hyperos-lab-details.jpg"><img src="hyperos-lab-details.jpg" width="760" alt="Charging capsule and blurred bottom panels in Contacts, File Manager, and Security"></a></p>
-</details>
+<p align="center">
+  <a href="hyperos-lab-details.jpg"><img src="hyperos-lab-details.jpg" width="760" alt="Charging capsule and blurred bottom panels in Contacts, File Manager, and Security"></a><br>
+  <em>Charging capsule and glass panels</em>
+</p>
 
 <p align="center">
   <a href="lab-beta29-calls.jpg"><img src="lab-beta29-calls.jpg" width="760" alt="Glass in Calls and Contacts"></a><br>
